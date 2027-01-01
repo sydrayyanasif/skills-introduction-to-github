@@ -14,3 +14,7 @@ Remember, it's self-paced so feel free to take a break! ☕️
 
 &copy; 2025 GitHub &bull; [Code of Conduct](https://www.contributor-covenant.org/version/2/1/code_of_conduct/code_of_conduct.md) &bull; [MIT License](https://gh.io/mit)
 
+## Exercise progress
+
+The [Introduction to GitHub exercise](https://github.com/sydrayyanasif/skills-introduction-to-github/issues/1) is still open. Follow the instructions in the issue to create a branch, commit a file, open a pull request and merge it. The exercise workflows are enabled so GitHub can check each step.
+
